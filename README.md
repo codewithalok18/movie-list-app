@@ -1,70 +1,75 @@
 # Getting Started with Create React App
+🎬 Movie List App
+A visually appealing React-based Movie Listing Application that displays movies from The Movie Database (TMDb) in a responsive grid layout.
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+🚀 Project Overview
 
-## Available Scripts
+The Movie List App fetches a collection of movies from TMDb API and presents them in a scrollable, grid-style format similar to a RecyclerView.
+It highlights the use of React Hooks, reusable components, environment variables, and responsive UI design.
 
-In the project directory, you can run:
+  🧠 Features Implemented
+ Fetches movies from TMDb API using a Collection ID
+Displays:
+🎥 Movie Poster
+ Release Year
+ Description / Overview
+ Gradient background with modern header
+ “Change API Key” / Refresh button on top
+ Loading indicator while data fetches
+ Error handling UI when API fails
+ Hover animation effects for cards
+ Fully responsive layout
 
-### `npm start`
+  🧩 Tech Stack Used
+      Category	                     Tools / Libraries
+   Frontend Framework	              React (Create React App)
+     HTTP Client	                       Axios
+       Styling	               CSS3 (Component-level CSS files)
+       Icons	                 React Icons (react-icons/ai, etc.)
+    API Source                   	The Movie Database (TMDb)
+   Version Control                       	Git & GitHub
+    Deployment                        	Vercel
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+  📁 Folder Structure 
+movie-list-app/
+│
+├── public/
+│   └── index.html
+│
+├── src/
+│   ├── components/
+│   │   ├── MovieList.js
+│   │   └── MovieList.css
+│   ├── App.js
+│   ├── App.css
+│   ├── api.js
+│   ├── index.js
+│   └── utils/
+│
+├── .env
+├── .gitignore
+├── package.json
+└── README.md
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+⚙️ Setup Instructions
+Step 1: Clone the repository
 
-### `npm test`
+git clone https://github.com/codewithalok18/movie-list-app.git
+cd movie-list-app
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Step 2: Install dependencies
+npm install
 
-### `npm run build`
+Step 3: Run the development server
+npm start
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+👨‍💻 Author
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Alok Kumar
+💼 Full Stack Developer | React • Java • API Integration
+alokkumarjaiswal37@gmail.com
+codewithalok18
+https://www.linkedin.com/in/alokjaiswal05/
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-### `npm run eject`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
